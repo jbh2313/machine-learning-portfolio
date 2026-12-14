@@ -1,0 +1,137 @@
+Beta Angle: 0.00 degrees	Docking Energy: 569420.018132
+Beta Angle: 3.60 degrees	Docking Energy: 8472228.155811
+Beta Angle: 7.20 degrees	Docking Energy: 2211111174.731853
+Beta Angle: 10.80 degrees	Docking Energy: 491314824.634886
+Beta Angle: 14.40 degrees	Docking Energy: 38437281.193113
+Beta Angle: 18.00 degrees	Docking Energy: 805066.334102
+Beta Angle: 21.60 degrees	Docking Energy: 2475.162068
+Beta Angle: 25.20 degrees	Docking Energy: -95.884202
+Beta Angle: 28.80 degrees	Docking Energy: -32.169338
+Beta Angle: 32.40 degrees	Docking Energy: 334451.657676
+Beta Angle: 36.00 degrees	Docking Energy: 711059906.050490
+Beta Angle: 39.60 degrees	Docking Energy: 1150235.968786
+Beta Angle: 43.20 degrees	Docking Energy: 69133809415.452530
+Beta Angle: 46.80 degrees	Docking Energy: 44298.616638
+Beta Angle: 50.40 degrees	Docking Energy: 421491103.329591
+Beta Angle: 54.00 degrees	Docking Energy: 4869.797741
+Beta Angle: 57.60 degrees	Docking Energy: -32.169338
+Beta Angle: 61.20 degrees	Docking Energy: 283030590.890308
+Beta Angle: 64.80 degrees	Docking Energy: 317707823.217217
+Beta Angle: 68.40 degrees	Docking Energy: 55744.724429
+Beta Angle: 72.00 degrees	Docking Energy: 38437281.193113
+Beta Angle: 75.60 degrees	Docking Energy: -116.310462
+Beta Angle: 79.20 degrees	Docking Energy: 283030590.890305
+Beta Angle: 82.80 degrees	Docking Energy: 1266244224754.455078
+Beta Angle: 86.40 degrees	Docking Energy: 569420.018132
+Beta Angle: 90.00 degrees	Docking Energy: 131.521052
+Beta Angle: 93.60 degrees	Docking Energy: 4890826980.398564
+Beta Angle: 97.20 degrees	Docking Energy: 69133809415.447067
+Beta Angle: 100.80 degrees	Docking Energy: 491314824.634885
+Beta Angle: 104.40 degrees	Docking Energy: -72.483426
+Beta Angle: 108.00 degrees	Docking Energy: 814604.324960
+Beta Angle: 111.60 degrees	Docking Energy: 94026.392058
+Beta Angle: 115.20 degrees	Docking Energy: -95.884202
+Beta Angle: 118.80 degrees	Docking Energy: 636564.524070
+Beta Angle: 122.40 degrees	Docking Energy: 76227.215615
+Beta Angle: 126.00 degrees	Docking Energy: -116.301944
+Beta Angle: 129.60 degrees	Docking Energy: 1150235.968786
+Beta Angle: 133.20 degrees	Docking Energy: 2211111174.732525
+Beta Angle: 136.80 degrees	Docking Energy: 1717.478808
+Beta Angle: 140.40 degrees	Docking Energy: 1027897633.761050
+Beta Angle: 144.00 degrees	Docking Energy: 4869.797741
+Beta Angle: 147.60 degrees	Docking Energy: 636564.524070
+Beta Angle: 151.20 degrees	Docking Energy: 2211111174.732969
+Beta Angle: 154.80 degrees	Docking Energy: 1757509.028473
+Beta Angle: 158.40 degrees	Docking Energy: 55744.724429
+Beta Angle: 162.00 degrees	Docking Energy: -72.483426
+Beta Angle: 165.60 degrees	Docking Energy: 159815847.720096
+Beta Angle: 169.20 degrees	Docking Energy: -95.884202
+Beta Angle: 172.80 degrees	Docking Energy: 1266244224754.239014
+Beta Angle: 176.40 degrees	Docking Energy: 131.521052
+Beta Angle: 180.00 degrees	Docking Energy: 801725878237.555298
+Beta Angle: 183.60 degrees	Docking Energy: 4.031879
+Beta Angle: 187.20 degrees	Docking Energy: 69133809415.353439
+Beta Angle: 190.80 degrees	Docking Energy: -116.310462
+Beta Angle: 194.40 degrees	Docking Energy: 586564.992616
+Beta Angle: 198.00 degrees	Docking Energy: 721.220083
+Beta Angle: 201.60 degrees	Docking Energy: 94026.392058
+Beta Angle: 205.20 degrees	Docking Energy: 283030590.890050
+Beta Angle: 208.80 degrees	Docking Energy: 79810456.078609
+Beta Angle: 212.40 degrees	Docking Energy: 54968354.033576
+Beta Angle: 216.00 degrees	Docking Energy: -116.301944
+Beta Angle: 219.60 degrees	Docking Energy: 44298.616638
+Beta Angle: 223.20 degrees	Docking Energy: 283030590.889980
+Beta Angle: 226.80 degrees	Docking Energy: 200506.282956
+Beta Angle: 230.40 degrees	Docking Energy: 1027897633.758955
+Beta Angle: 234.00 degrees	Docking Energy: 334451.657676
+Beta Angle: 237.60 degrees	Docking Energy: 79810456.078627
+Beta Angle: 241.20 degrees	Docking Energy: 69133809415.241150
+Beta Angle: 244.80 degrees	Docking Energy: 1757509.028476
+Beta Angle: 248.40 degrees	Docking Energy: 805066.334100
+Beta Angle: 252.00 degrees	Docking Energy: 586564.992615
+Beta Angle: 255.60 degrees	Docking Energy: 40587396129.801720
+Beta Angle: 259.20 degrees	Docking Energy: -95.884202
+Beta Angle: 262.80 degrees	Docking Energy: 8472228.155851
+Beta Angle: 266.40 degrees	Docking Energy: 801725878238.484863
+Beta Angle: 270.00 degrees	Docking Energy: 1122257177.038850
+Beta Angle: 273.60 degrees	Docking Energy: 4.031879
+Beta Angle: 277.20 degrees	Docking Energy: 2211111174.736794
+Beta Angle: 280.80 degrees	Docking Energy: 159815847.719798
+Beta Angle: 284.40 degrees	Docking Energy: 2008481.877301
+Beta Angle: 288.00 degrees	Docking Energy: 721.220083
+Beta Angle: 291.60 degrees	Docking Energy: 2475.162068
+Beta Angle: 295.20 degrees	Docking Energy: 2211111174.736296
+Beta Angle: 298.80 degrees	Docking Energy: 219208.563171
+Beta Angle: 302.40 degrees	Docking Energy: 54968354.033602
+Beta Angle: 306.00 degrees	Docking Energy: 711059906.054185
+Beta Angle: 309.60 degrees	Docking Energy: 1717.478808
+Beta Angle: 313.20 degrees	Docking Energy: -95.884202
+Beta Angle: 316.80 degrees	Docking Energy: 200506.282956
+Beta Angle: 320.40 degrees	Docking Energy: 421491103.329521
+Beta Angle: 324.00 degrees	Docking Energy: 76227.215615
+Beta Angle: 327.60 degrees	Docking Energy: 219208.563171
+Beta Angle: 331.20 degrees	Docking Energy: 69133809415.354568
+Beta Angle: 334.80 degrees	Docking Energy: 317707823.217560
+Beta Angle: 338.40 degrees	Docking Energy: 814604.324960
+Beta Angle: 342.00 degrees	Docking Energy: 2008481.877304
+Beta Angle: 345.60 degrees	Docking Energy: 40587396129.634010
+Beta Angle: 349.20 degrees	Docking Energy: 283030590.890277
+Beta Angle: 352.80 degrees	Docking Energy: 4890826980.398778
+Beta Angle: 356.40 degrees	Docking Energy: 1122257177.033538
+
+
+Best Docking Energy: -116.310462
+Best Angle: 75.60 degrees
+
+Best Coordinates: 
+[[-0.75730387 -0.417       2.31476907]
+ [-0.31338149  0.672       1.39456805]
+ [-0.67440638  2.035       1.96685384]
+ [-0.32770251  3.125       1.22971991]
+ [-0.8947438   0.473      -0.01653856]
+ [-0.07144524 -0.463      -0.88440691]
+ [ 1.06650061  0.01       -1.57177016]
+ [-0.4001612  -1.802      -0.99949738]
+ [ 1.8313894  -0.846      -2.36274054]
+ [ 0.36561951 -2.662      -1.80086989]
+ [ 1.47832466 -2.184      -2.4842448 ]
+ [-1.31306867  2.051       3.16702694]
+ [-0.513372   -1.304       1.92413466]
+ [-0.30721447 -0.308       3.20174457]
+ [-1.74924303 -0.368       2.4350591 ]
+ [ 1.32713043  0.972      -1.49116559]
+ [-1.19264869 -2.161      -0.50554437]
+ [ 2.6354402  -0.496      -2.84243557]
+ [ 0.1100067  -3.625      -1.88056362]
+ [ 2.01965469 -2.798      -3.05827859]]
+
+Rotation Matrix: 
+[[ 0.99802673  0.         -0.06279052]
+ [ 0.          1.          0.        ]
+ [ 0.06279052  0.          0.99802673]]
+
+Initial RMSD: 6.835577 	Most Favorable RMSD: 0.275662
+
+This program takes about 1.5 minutes to run. It would be even longer if the
+ligand had to be rotated around all 3 axes. This is why a better search
+strategy is crucial to developing practical ways to model ligand docking.
