@@ -1,0 +1,1 @@
+This is the final project that I completed for the course on linear algebra for AI. The main objectives and findings of the project are presented in the 'Linear Algebra Project Presentation' file. They should be fairly straightforward to follow. The main body of code is the 'Final.ipynb' file in the source folder.
